@@ -1,6 +1,6 @@
-# NSR Remora 3 Programmer
+# NSR Programmer
 
-A single-purpose variant for NSR's Remora 3 ESC only: white/red/black theme, a browser-standard system font, an NSR-only motor catalog, and no Settings/Music tabs.
+A single-purpose variant for NSR's ESC only: white/red/black theme, a browser-standard system font, an NSR-only motor catalog, and no Settings/Music tabs.
 
 Built with `idf.py build -D BRAND=nsr`.
 
@@ -24,7 +24,7 @@ Two built-in presets — **High Performance** and **Softer Acceleration** — ea
 
 ## Wi-Fi
 
-Default SSID is `NSR-Remora3` instead of the generic `ESCape32-WiFi-Link`, so it's unambiguous which device you're connecting to.
+Default SSID is `NSR-Programmer` instead of the generic `ESCape32-WiFi-Link`, so it's unambiguous which device you're connecting to.
 
 ![NSR Wi-Fi tab](images/nsr-wifi.jpg)
 

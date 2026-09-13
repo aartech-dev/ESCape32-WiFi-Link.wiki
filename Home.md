@@ -7,7 +7,7 @@ This one source tree builds two branded products, selected at build time via the
 | Brand | Page | Purpose |
 |---|---|---|
 | **AART** | [AART Remora Programmer](AART-Remora-Programmer) | Full-featured programmer for the Remora™ eCom board — all tabs, all vendors' motors, full parameter table |
-| **NSR** | [NSR Remora 3 Programmer](NSR-Remora-3-Programmer) | Single-purpose programmer for NSR's Remora 3 ESC only — NSR-only motor catalog, no Settings/Music tabs |
+| **NSR** | [NSR Programmer](NSR-Programmer) | Single-purpose programmer for NSR's ESC only — NSR-only motor catalog, no Settings/Music tabs |
 
 ## Getting started
 
