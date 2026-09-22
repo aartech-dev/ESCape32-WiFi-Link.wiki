@@ -4,6 +4,17 @@ The full-featured build: dark theme, purple accent, all six tabs, and a built-in
 
 Built with the default brand (`BRAND=aart`, or simply omit `-D BRAND=...`).
 
+## Connecting
+
+Join the `ESCape32-WiFi-Link` access point and your phone's captive-portal
+popup (iOS's Captive Network Assistant, Android's sign-in prompt) opens
+automatically. That popup is sandboxed and can't run the full app, so it
+shows a minimal landing page instead — tap **Open Configurator** to launch
+it in your real browser, where the full app (WebSocket, motor database,
+etc.) works normally.
+
+![AART captive-portal landing page](images/aart-landing.jpg)
+
 ## eCom
 
 Quick-select motor presets and the 12 essential parameters for slot car tuning.

@@ -4,6 +4,17 @@ A single-purpose variant for NSR's ESC only: white/red/black theme, a browser-st
 
 Built with `idf.py build -D BRAND=nsr`.
 
+## Connecting
+
+Join the `NSR-Programmer` access point and your phone's captive-portal
+popup (iOS's Captive Network Assistant, Android's sign-in prompt) opens
+automatically. That popup is sandboxed and can't run the full app, so it
+shows a minimal landing page instead — tap **Open Configurator** to launch
+it in your real browser, where the full app (WebSocket, motor database,
+etc.) works normally.
+
+![NSR captive-portal landing page](images/nsr-landing.jpg)
+
 ## eCom
 
 Same 12 essential parameters as the AART build, but the motor preset dropdown only ever shows NSR entries.
