@@ -18,6 +18,11 @@ etc.) works normally.
 ## eCom
 
 Same 12 essential parameters as the AART build, but the motor preset dropdown only ever shows NSR entries.
+The live throttle slider is flanked by a **Stop** button at the zero end and
+a **Start** button at the full-throttle end, so both ends of the range are
+one tap away. Decreases are ramped down in small steps to limit
+regenerative-braking current spikes; increases (Start included) apply
+immediately.
 
 ![NSR eCom tab](images/nsr-ecom.jpg)
 

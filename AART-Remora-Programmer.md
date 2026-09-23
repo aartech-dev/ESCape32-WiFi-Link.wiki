@@ -18,6 +18,12 @@ etc.) works normally.
 ## eCom
 
 Quick-select motor presets and the 12 essential parameters for slot car tuning.
+The live throttle slider (also on the Settings tab) is flanked by a **Stop**
+button at the zero end and a **Start** button at the full-throttle end, so
+both ends of the range are one tap away. Decreases — from Stop or from
+dragging the slider down — are ramped down in small steps to limit
+regenerative-braking current spikes; increases (Start included) apply
+immediately.
 
 ![AART eCom tab](images/aart-ecom.jpg)
 
