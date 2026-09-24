@@ -8,12 +8,7 @@ Built with `idf.py build -D BRAND=nsr`.
 
 Join the `NSR-Programmer` access point and your phone's captive-portal
 popup (iOS's Captive Network Assistant, Android's sign-in prompt) opens
-automatically. That popup is sandboxed and can't run the full app, so it
-shows a minimal landing page instead — tap **Open Configurator** to launch
-it in your real browser, where the full app (WebSocket, motor database,
-etc.) works normally.
-
-![NSR captive-portal landing page](images/nsr-landing.jpg)
+automatically, loading the app directly — no extra tap needed.
 
 ## eCom
 
