@@ -49,4 +49,4 @@ Default SSID is `NSR-Programmer` instead of the generic `ESCape32-WiFi-Link`, so
 The **Settings** (full parameter table) and **Music** (RTTTL editor) tabs are removed entirely for this brand — see the `removeUnbrandedTabs()` function in `main/root.html`.
 
 ---
-See also: [AART Remora Programmer](AART-Remora-Programmer) · [Home](Home)
+See also: [AART Remora Programmer](AART-Remora-Programmer) · [Slot.it Programmer](Slotit-Programmer) · [Home](Home)

@@ -58,4 +58,4 @@ RTTTL startup-melody editor with volume control.
 ![AART Music tab](images/aart-music.jpg)
 
 ---
-See also: [NSR Programmer](NSR-Programmer) · [Home](Home)
+See also: [NSR Programmer](NSR-Programmer) · [Slot.it Programmer](Slotit-Programmer) · [Home](Home)
